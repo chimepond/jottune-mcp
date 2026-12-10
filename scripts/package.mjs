@@ -66,7 +66,7 @@ export async function stagePackage({synthRoot, output}) {
     delete manifest.scripts;
     await copyFiles(sdk,path.join(target,'synth'),files);
     await fs.writeFile(path.join(target,'synth-release.json'),JSON.stringify({
-      format:1, source_revision:synth.revision, engine_source:'chimepond/jottune-synth',
+      format:1, source_revision:synth.revision, engine_source:'nmicic/jottune-synth',
       mcp_source_revision:mcp.revision,
     },null,2)+'\n');
     // The source checkout stays private. Expose a publishable manifest only

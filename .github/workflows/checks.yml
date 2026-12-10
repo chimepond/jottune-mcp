@@ -39,7 +39,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          repository: chimepond/jottune-synth
+          repository: nmicic/jottune-synth
           ref: ${{ env.SDK_SHA }}
           path: jottune-synth
           persist-credentials: false

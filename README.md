@@ -50,9 +50,9 @@ running `doctor` or `config`. After upgrading the JotTune package, rerun
 
 ## Related repositories
 
-- [JotTune Synth](https://github.com/chimepond/jottune-synth) is the renderer,
+- [JotTune Synth](https://github.com/nmicic/jottune-synth) is the renderer,
   the TL format and the SDK that this server runs. Its README has the project map.
-- The [synth examples](https://github.com/chimepond/jottune-synth/tree/main/examples)
+- The [synth examples](https://github.com/nmicic/jottune-synth/tree/main/examples)
   include complete songs you can play locally. More are in the
   [ChimePond collection](https://github.com/chimepond/tunes).
 - [ChimePond](https://chimepond.com) is the separately operated sharing platform.
